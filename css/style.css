@@ -1,0 +1,154 @@
+/* *{
+  border: 1px solid red;
+} */
+@font-face {
+  font-family: American Typewriter;
+  src: url(../fonts/AmericanTypewriterBQ-Bold.otf);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #f7f7f7;
+  background-color:rgb(0, 0, 0);
+}
+
+p{
+  color: #959494;
+}
+p:hover{
+  color: tomato;
+}
+
+.layout_margin {
+  margin: 90px 0;
+}
+
+.layout_padding {
+  padding: 90px 0;
+}
+
+a,
+a:hover,
+a:focus {
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: initial;
+}
+
+
+.dish_section .row {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.dish_section .dish_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+
+.dish_section .dish_container .box {
+  -ms-flex-preferred-size: calc(50% - 20px);
+      flex-basis: calc(50% - 20px);
+  margin: 10px;
+  border: 10px solid #f8f8f8;
+}
+
+.dish_section .dish_container .box img {
+  width: 100%;
+}
+
+.dish_section .dish_container .box:hover {
+  border: 10px solid tomato;
+}
+
+.dish_section .detail-box {
+  padding-left: 10%;
+  text-align: right;
+}
+
+.dish_section .detail-box .heading_container {
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.dish_section .detail-box p {
+  margin-top: 20px;
+}
+
+.dish_section .detail-box a {
+  display: inline-block;
+  padding: 8px 35px;
+  background-color: #262626;
+  color: #ffffff;
+  border: 1px solid #262626;
+  margin-top: 30px;
+}
+
+.dish_section .detail-box a:hover {
+  background-color: transparent;
+  color: #262626;
+}
+
+.client_section .heading_container {
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+}
+
+.client_section .box {
+  width: 75%;
+  margin: 90px auto;
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.client_section .box .client_id h4 {
+  margin: 0;
+  margin-left: 15px;
+}
+
+.client_section .box .detail-box {
+  margin-top: 30px;
+}
+
+.client_section .carousel-indicators {
+  margin: 0;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  bottom: -15px;
+}
+
+.client_section .carousel-indicators li {
+  margin: 0 3px;
+  width: 20px;
+  height: 20px;
+  opacity: 1;
+  background-color: tomato;
+  border-radius: 100%;
+}
+
+.client_section .carousel-indicators li.active {
+  background-color: #252525;
+}
+
+/* footer section*/
+.footer_section p {
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer_section a {
+  color: #ffffff;
+}
+/*# sourceMappingURL=style.css.map */
